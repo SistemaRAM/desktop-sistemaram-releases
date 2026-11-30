@@ -2484,5 +2484,19 @@
         "sha256": "0d49d073081b45830e692b70b6e752393b16116a2277fb0f4291c4c4062873c9"
       }
     ]
+  },
+  "18.0.3.15": {
+    "name": "18.0.3.15",
+    "tag": "18.0.3.15",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.15",
+    "description": "Melhorias e ajustes \"Tabela de Preço x Comissão e Margem\"\r\n- Customizações cliente.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.15/RAMSolution.exe",
+        "size": 48034304,
+        "sha256": "2cfb3a064b7880c109461fa9a63ec98700857da0cd225cb313d77592973d88f5"
+      }
+    ]
   }
 }
