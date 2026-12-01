@@ -2498,5 +2498,19 @@
         "sha256": "2cfb3a064b7880c109461fa9a63ec98700857da0cd225cb313d77592973d88f5"
       }
     ]
+  },
+  "18.0.3.16": {
+    "name": "18.0.3.16",
+    "tag": "18.0.3.16",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.16",
+    "description": "x",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.16/RAMSolution.exe",
+        "size": 48006656,
+        "sha256": "709560397c13ca858d0d65f2a71d3ff6f106ba9a927ab55297f8817e3183b6fc"
+      }
+    ]
   }
 }
