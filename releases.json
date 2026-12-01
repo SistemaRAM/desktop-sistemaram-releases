@@ -2503,14 +2503,7 @@
     "name": "18.0.3.16",
     "tag": "18.0.3.16",
     "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.16",
-    "description": "Integração Ideris (HubRAM)\n  - Estoque: corrigido o envio do saldo de estoque do sistema para a Ideris.\n  - Pedidos Shopee: o desconto não é mais abatido duas vezes na importação.\n  - Formas de pagamento: um pedido da Ideris agora aceita mais de uma forma de pagamento (1:N).\n\nPedido de Compra / Etiquetas\n  - Novo parâmetro RAM_COM_ETIQUETA_NAO_USAR_NOVOPRECO: quando está em 1, a etiqueta gerada pela aba Etiquetas do pedido sai com o preço de venda do cadastro do produto, e não com o novo preço calculado na entrada.\n\nControle de Caixa / PDV\n  - Fechamento de Caixa: o rodapé passa a descontar o troco do valor em dinheiro (antes mostrava o valor bruto entregue pelos clientes).\n  - Painel Gerencial PDV: corrigido o cálculo de pedidos pagos em mais de uma parcela e o troco, que agora sai só do dinheiro e não das outras formas (ex.: débito).",
-    "anexos": [
-      {
-        "name": "RAMSolution.exe",
-        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.16/RAMSolution.exe",
-        "size": 48006656,
-        "sha256": "709560397c13ca858d0d65f2a71d3ff6f106ba9a927ab55297f8817e3183b6fc"
-      }
-    ]
+    "description": "Integração Ideris (HubRAM)\r\n  - Estoque: corrigido o envio do saldo de estoque do sistema para a Ideris.\r\n  - Pedidos Shopee: o desconto não é mais abatido duas vezes na importação.\r\n  - Formas de pagamento: um pedido da Ideris agora aceita mais de uma forma de pagamento (1:N).\r\n\r\nPedido de Compra / Etiquetas\r\n  - Novo parâmetro RAM_COM_ETIQUETA_NAO_USAR_NOVOPRECO: quando está em 1, a etiqueta gerada pela aba Etiquetas do pedido sai com o preço de venda do cadastro do produto, e não com o novo preço calculado na entrada.\r\n\r\nControle de Caixa / PDV\r\n  - Fechamento de Caixa: o rodapé passa a descontar o troco do valor em dinheiro (antes mostrava o valor bruto entregue pelos clientes).\r\n  - Painel Gerencial PDV: corrigido o cálculo de pedidos pagos em mais de uma parcela e o troco, que agora sai só do dinheiro e não das outras formas (ex.: débito).\r",
+    "anexos": []
   }
 }
