@@ -2540,5 +2540,19 @@
         "sha256": "eaed6fcfd10ced5698db15adaf7440f95e96cfc9404b2e19c40664ab3af0059f"
       }
     ]
+  },
+  "18.0.3.19": {
+    "name": "18.0.3.19",
+    "tag": "18.0.3.19",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.19",
+    "description": "Relat. Orçamentos/Pedidos\r\n- Correção do Parâmetro Casas Decimais.\r\n\r\nOrçamentos/Pedidos\r\n- Botão \"Reforma\", mostra o preço e total do pedido na reforma tributária.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.19/RAMSolution.exe",
+        "size": 48545792,
+        "sha256": "d400293784e948efba9f2fece9c50ce1425c7579d5bb8bd6b1b9ad7e603a52d4"
+      }
+    ]
   }
 }
