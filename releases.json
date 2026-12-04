@@ -2532,13 +2532,6 @@
     "tag": "18.0.3.18",
     "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.18",
     "description": "## Versão 18.0.3.18\r\n\r\n### Fiscal\r\n- NF-e: informação complementar com a opção \"Descontar no financeiro\" lança a alíquota (ex.: Funrural) como desconto no financeiro e na fatura do XML.\r\n- NFC-e: produto combustível sem Cód. ANP mostra aviso, em vez do erro \"'' is not a valid integer value\".\r\n\r\n### Financeiro – Conciliação OFX\r\n- Baixa gravada sem caixa passa a aparecer como \"Já lançado\".\r\n- Títulos do CPF/CNPJ do extrato entram mesmo com vencimento distante.\r\n- \"Sem título em aberto\" mostra o motivo (agrupado ou já baixado).\r\n- Nova ação nas Regras do histórico: \"Só a forma de pagamento da baixa\".\r\n\r\n### Pedidos / Relatórios\r\n- Parâmetro RAM_PED_IMPRESSO_CASAS_DEC: casas da Qtde e do Preço no pedido impresso (1 e 2 vias); Total com 2 casas.\r\n- Pedido 1 via: coluna % ICMS (% IPI na entrada) com RAM_MOSTRAR_PORCENTAGEM_ICMS_PED_2VIAS = 1.\r\n- Parâmetro RAM_PDV_OCULTAR_PENDENTE: oculta o valor pendente no Cupom e no Pedido Não Fiscal.\r\n\r\n### Integrações\r\n- Cotação do dólar: corrigido erro HTTP 403 na consulta ao Banco Central.\r\n- HUB Ideris: estoque, desconto da Shopee em dobro e forma de pagamento 1:N.",
-    "anexos": [
-      {
-        "name": "RAMSolution.exe",
-        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.18/RAMSolution.exe",
-        "size": 48317440,
-        "sha256": "9b077b592dcb030ade854bf0f60e47c8f767d3143fddb3638d93f07afd76ebb7"
-      }
-    ]
+    "anexos": []
   }
 }
