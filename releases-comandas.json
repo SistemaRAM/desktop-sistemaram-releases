@@ -37,5 +37,19 @@
         "size": 14376960
       }
     ]
+  },
+  "comandas.1.0.0.4": {
+    "name": "comandas.1.0.0.4",
+    "tag": "comandas.1.0.0.4",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/comandas.1.0.0.4",
+    "description": "comandas.1.0.0.4",
+    "anexos": [
+      {
+        "name": "Server.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/comandas.1.0.0.4/Server.exe",
+        "size": 14306304,
+        "sha256": "21ca9675c6cf2fb0f0c32c6dd94a1a155164e59a2d19f8280bb5de702575c5c6"
+      }
+    ]
   }
 }
