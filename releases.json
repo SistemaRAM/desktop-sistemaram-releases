@@ -2554,5 +2554,19 @@
         "sha256": "d400293784e948efba9f2fece9c50ce1425c7579d5bb8bd6b1b9ad7e603a52d4"
       }
     ]
+  },
+  "18.0.3.20": {
+    "name": "18.0.3.20",
+    "tag": "18.0.3.20",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.20",
+    "description": "## Versão 18.0.3.20\n\n### Documentos fiscais (reforma tributária)\n- DANFE, DACTE e DAMDFE impressos pelos relatórios do ACBr, a partir do XML, no leiaute oficial com o quadro de IBS/CBS. Vale para visualizar, imprimir, e-mail, faturamento em lote e PDF. Ligado por padrão (parâmetro RAM_DANFE_ACBR_NOVO; 0 volta ao relatório anterior).\n- Visualizar NF-e, CT-e e MDF-e antes de transmitir, sem gravar nada e sem consumir número.\n- NF-e: vNFTot em 2026 igual ao total da nota (sem somar IBS/CBS), conforme NT 2025.002; a partir de 2027 volta a somar.\n- NF-e a partir de 2027: a CBS/IBS da nota entra na parcela 1 do financeiro (o cliente paga o vNFTot).\n- NF-e: desconto da informação complementar (ex.: Funrural) aplicado na nota, além do financeiro.\n- CT-e: CST e cClassTrib da CBS/IBS pelo grupo CTe do Cadastro da Empresa; rótulos do grupo corrigidos; alíquotas de transição pelo ano da emissão do CT-e.\n- Parâmetro RAM_IBSCBS_ALIQ_POR_ANO_NOVO: alíquotas de transição pelo ano da nota (2026: CBS 0,9% e IBS 0,1%; 2027-2028: IBS 0,05% estadual + 0,05% municipal).\n- Menu CADASTRO > Impostos: Ajustar Alíquotas Iniciais e Ajustar Alíquotas 2027 (saíram de CONFIGURAÇÃO).\n\n### Preço com CBS/IBS\n- Cadastro da Empresa, aba Impostos: \"Forma do preço com CBS/IBS\" (por fora, padrão, ou preço final travado A/B e por fora C), com ajuda \"Como usar\". Vale para a NF-e, o simulador do pedido, a receita de produtos e a análise de preço.\n- Simulador da reforma no pedido: mostra a CBS/IBS de teste de 2026; a janela de impressão cabe na tela.\n- Análise do Preço: botão Excel gera a planilha mesmo sem o Excel instalado (servidor/nuvem).\n\n### Estoque\n- Recálculo de saldo otimizado ligado por padrão (parâmetro RAM_ESTOQUE_RECALCULO_NOVO).\n\n### Tabela de preço / Pedidos\n- Pedido com item abaixo do preço mínimo pede a senha do gestor na gravação, também em pedidos já existentes.\n- Usuário pode configurar a tabela de preço nova antes de ligar o parâmetro RAM_TABPRECO_NOVO (Cadastro de Usuários > Comercial - 5).\n- Parâmetro RAM_COM_PRECOMINIMO_NOVO: item que volta ao preço mínimo ou acima deixa de ficar marcado (bolinha vermelha).\n\n### PDV / Consignado\n- PDV: importar comanda não trava mais quando a empresa está em outro servidor.\n- PDV: ajuste no troco lançado no financeiro e no foco dos campos de valor e código de barras.\n- Consignado: número de vias da impressão da devolução por parâmetro (RAM_CONS_DEVOLUCAO_NVIAS).\n\n### Outros\n- Balança Toledo (relatório 17): o arquivo CADASTRO.TXT não desalinha; produtos fora do padrão aparecem na mensagem final com o motivo.\n- App RAM Produção: observação da OP indica reembalagem quando a OP web não tem solução.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.20/RAMSolution.exe",
+        "size": 49187840,
+        "sha256": "a74ba980868ffa8830733d4d790f32ff1f13595aea3e75d8943813cdc7292c51"
+      }
+    ]
   }
 }
