@@ -2568,5 +2568,19 @@
         "sha256": "a74ba980868ffa8830733d4d790f32ff1f13595aea3e75d8943813cdc7292c51"
       }
     ]
+  },
+  "18.0.3.21": {
+    "name": "18.0.3.21",
+    "tag": "18.0.3.21",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.21",
+    "description": "## Versão 18.0.3.21\n\n### Documentos fiscais\n- SEFAZ em contingência (SVC-AN/SVC-RS): a empresa passa a trocar sozinha para a SVC e voltar para o normal, conforme o servidor da Sistema RAM, que acompanha o Portal Nacional da NF-e. Antes a troca dependia do suporte e não era aplicada.\n- NFC-e não tem SVC: com a empresa em contingência SVC, a NFC-e continua sendo emitida no modo normal; a NF-e seguinte volta para a SVC.\n\n### PDV\n- Parâmetro RAM_PDV_AGRUPAMENTO_AUTOMATICO: ao puxar a comanda no PDV, itens sem OBS agrupam com o mesmo produto, itens com OBS ficam em linha separada (mesma OBS também agrupa). Padrão desligado.\n- Pedido Simples: impressão direta não abre mais a janela de escolha da impressora.\n\n### Caixa\n- Relatório de fechamento de caixa: valores em DINHEIRO detalhados no resumo.\n\n### Cadastros\n- Nome fantasia e razão social gravados sem espaços no início e no fim (vendedor com espaço no nome não aparecia no pedido vindo do App).",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.21/RAMSolution.exe",
+        "size": 49185792,
+        "sha256": "950cfbcda3167338fd252d9bda7e1531e4851567dc76c6e3fda6ffe3620510e5"
+      }
+    ]
   }
 }
