@@ -2596,5 +2596,19 @@
         "sha256": "201272eae6f6e2bf10ac77078e4058962216cc594d2b210c7822607b91e36f4f"
       }
     ]
+  },
+  "18.0.3.23": {
+    "name": "18.0.3.23",
+    "tag": "18.0.3.23",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.23",
+    "description": "## Versão 18.0.3.23\n\n### Faturamento\n- Nova tela Empresa Emissora por Documento (menu do Faturamento, com permissão própria no cadastro de usuário): define qual empresa emite cada tipo de documento (DANFE Normal, DANFE Simples e Cupom). Ligada pelo parâmetro RAM_EMISSORA_POR_DOC_NOVO, a empresa emissora é gravada no pedido e usada na emissão. Cliente com CNPJ sem regime tributário bloqueia a gravação do pedido até o regime ser preenchido. Padrão desligado. A tela tem Como usar.\n- Faturamento em Lote: nova coluna Emissora e filtro por empresa emissora. A nota do pedido passa a ser localizada pela empresa que emitiu.\n\n### CT-e\n- Antes de transmitir, o CT-e com Valor a Receber maior que o Valor da Prestação é barrado com os valores e o que fazer. Antes, a SEFAZ rejeitava com \"Valor a receber deve ser menor ou igual Valor da Prestação\".\n- \"% do CT-e\" da empresa: ao calcular o Valor a Receber pelo valor da carga, o Valor da Prestação passa a acompanhar.\n\n### Pedidos e PDV\n- PDV, Resgatar Pedido (CTRL+R): com o parâmetro RAM_DAV_TOTAL_ITENS_NOVO ligado, o valor do pedido em aberto na grade passa a ser a soma dos itens, incluindo os itens lançados no caixa. Antes, mostrava o total da última gravação.\n\n### Logística\n- Envio da rota para o RAM Logística: novo parâmetro RAM_LOG_ENVIAR_PESO_NOVO. Ligado, envia o peso da rota e a capacidade do caminhão (cadastro de caminhões, pela placa), para o indicador de ocupação da frota. Padrão desligado.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.23/RAMSolution.exe",
+        "size": 49598464,
+        "sha256": "3c207f02ae23c0690305cb1dbdc26a7549a2e96f60f576065f2db2d63b9e32b0"
+      }
+    ]
   }
 }
