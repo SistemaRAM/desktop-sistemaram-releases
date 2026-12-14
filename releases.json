@@ -2582,5 +2582,19 @@
         "sha256": "950cfbcda3167338fd252d9bda7e1531e4851567dc76c6e3fda6ffe3620510e5"
       }
     ]
+  },
+  "18.0.3.22": {
+    "name": "18.0.3.22",
+    "tag": "18.0.3.22",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.22",
+    "description": "## Versão 18.0.3.22\n\n### Pedidos e PDV\n- Pedido não fiscal (cupom): novo parâmetro RAM_DAV_TOTAL_ITENS_NOVO. Ligado, o TOTAL impresso passa a ser a soma dos itens listados (com serviço, frete, adicionais e desconto do pedido) e a linha DESCONTO aparece. Antes, o pedido impresso no caixa antes de finalizar podia sair com o total antigo. Padrão desligado.\n- Impressão e visualização do pedido não fiscal passam a ficar registradas no log do usuário (itens e total).\n- PDV: novo parâmetro RAM_PDV_LOG_ITENS. Ligado, grava no log do usuário cada item incluído na venda. Padrão desligado.\n- Orçamentos/Pedidos, Copiar/Colar: novo parâmetro RAM_COM_COPIAR_STATUS_PEDIDO. Ligado, o pedido copiado vem com o mesmo status do original. Padrão desligado (o pedido copiado fica sem status, como antes).\n\n### Financeiro\n- Conciliação Bancária (OFX), regra \"Só a forma de pagamento da baixa\": no financeiro sem baixa parcial, a forma de pagamento do título também passa a ser trocada pela da regra (era a única que aparecia na tela). \"Desfazer conciliação\" volta a forma anterior. Ajuda da tela atualizada.\n\n### Cadastros\n- Simulador de preço (Receita de Produtos): o ajuste de preço passa a ser replicado para todas as empresas com o mesmo SKU. Antes, só a primeira encontrada era ajustada.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.22/RAMSolution.exe",
+        "size": 49190400,
+        "sha256": "201272eae6f6e2bf10ac77078e4058962216cc594d2b210c7822607b91e36f4f"
+      }
+    ]
   }
 }
