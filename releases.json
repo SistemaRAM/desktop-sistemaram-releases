@@ -2610,5 +2610,19 @@
         "sha256": "3c207f02ae23c0690305cb1dbdc26a7549a2e96f60f576065f2db2d63b9e32b0"
       }
     ]
+  },
+  "18.0.3.24": {
+    "name": "18.0.3.24",
+    "tag": "18.0.3.24",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.24",
+    "description": "## Versão 18.0.3.24\r\n\r\n### CT-e\r\n- Corrigida a rejeição 531 (\"Valor a receber deve ser menor ou igual Valor da Prestação\") no CT-e de empresa sem CBS, como as do Simples Nacional. Pela NT 2026.004, a SEFAZ compara o Valor a Receber com o total do documento (vTotDFe), que só era informado quando a empresa tinha CBS. Agora o total vai sempre no XML.\r",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.24/RAMSolution.exe",
+        "size": 49599488,
+        "sha256": "2753f5d8f06989258bfb9a0fc5ef2a9da3a98a96eb76d266029deaaf925960a2"
+      }
+    ]
   }
 }
