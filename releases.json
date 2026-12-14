@@ -2624,5 +2624,19 @@
         "sha256": "2753f5d8f06989258bfb9a0fc5ef2a9da3a98a96eb76d266029deaaf925960a2"
       }
     ]
+  },
+  "18.0.3.25": {
+    "name": "18.0.3.25",
+    "tag": "18.0.3.25",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.25",
+    "description": "## Versão 18.0.3.25\r\n\r\n### CT-e\r\n- NT 2026.005 (Simples Nacional no CT-e, em produção desde 14/12/2026): empresa do Simples Nacional passa a enviar o grupo de IBS/CBS com CST, cClassTrib e o grupo de tributação do Simples (gTribSN), com alíquota e valor zero em 2026. Corrige a rejeição 1101 (\"Grupo de tributação do Simples Nacional (gTribSN) obrigatório para optante sem regime regular\"). O CST e o cClassTrib vêm do grupo CTe do cadastro da empresa; sem preenchimento, vão 000 e 000001. Empresas do regime normal não mudam.\r\n- Importante: os schemas do CT-e na pasta C:\\RAMSolution\\Schemas\\CTe precisam estar atualizados com os da reforma tributária. Com os schemas antigos, a validação acusa \"vTotDFe: This element is not expected\".\r",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.25/RAMSolution.exe",
+        "size": 49599488,
+        "sha256": "fec5157f4cc69c72a06c86b109d13c7eedac95231465f81b57f16b9cc68af834"
+      }
+    ]
   }
 }
