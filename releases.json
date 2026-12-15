@@ -2638,5 +2638,19 @@
         "sha256": "fec5157f4cc69c72a06c86b109d13c7eedac95231465f81b57f16b9cc68af834"
       }
     ]
+  },
+  "18.0.3.26": {
+    "name": "18.0.3.26",
+    "tag": "18.0.3.26",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.26",
+    "description": "## Versão 18.0.3.26\r\n\r\n### Notas Fiscais\r\n- NF-e complementar: passa a usar a chave informada na aba Informações Complementares (campo \"Chave NF referenciada\"), além do número em \"NFe Referenciada\". Não gera mais a referência vazia, que a SEFAZ rejeitava com \"NFref: Missing child element(s)\". Antes de transmitir, o sistema avisa o motivo e para quando a chave está errada (dígito verificador, CNPJ ou data não conferem), quando a NF-e informada em \"NFe Referenciada\" não existe ou quando a nota não tem nenhuma referência (rejeição 254).\r\n\r\n### CT-e\r\n- Medidas da carga: cada campo preenchido (Cubagem, Peso Bruto, Peso Líquido, Peso Cubado e Quantidade) vai para o XML como uma medida própria. Antes, só o último campo preenchido era enviado, e o DACTE saía com volumes e cubagem zerados. Os CT-e já autorizados não mudam.\r\n\r\n### Estoque\r\n- Giro do Estoque: uma coluna para cada mês do período escolhido, no lugar das colunas fixas de -60, -30 e +30 dias. A soma dos meses dá o Mov. Atual. Os ajustes manuais de estoque não entram mais nas saídas, nos meses, no consumo e no giro. \"Qtd. Movimentação\" passa a se chamar \"Nº de Saídas\".\r\n- Giro do Estoque: o filtro de produto aceita vários códigos separados por vírgula, e o duplo clique no campo abre a consulta de produtos.\r\n\r\n### Integrações\r\n- Importação de pedidos de marketplace: quando o produto é encontrado pelo SKU, o sistema grava o vínculo com o anúncio, e as próximas importações já encontram o produto direto.\r\n\r\n### Conexão com o banco\r\n- Conexão por servidor (com porta): o sistema deixou de cortar a primeira letra da senha do banco. Quem colocou um espaço antes da senha como contorno não precisa mudar nada.\r",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.26/RAMSolution.exe",
+        "size": 49604096,
+        "sha256": "6addbcaee1862d5db0ff9d12f50d0f2a465c4da84ae8734e2c0222aeab40e6de"
+      }
+    ]
   }
 }
