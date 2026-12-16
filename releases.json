@@ -2652,5 +2652,19 @@
         "sha256": "6addbcaee1862d5db0ff9d12f50d0f2a465c4da84ae8734e2c0222aeab40e6de"
       }
     ]
+  },
+  "18.0.3.27": {
+    "name": "18.0.3.27",
+    "tag": "18.0.3.27",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.27",
+    "description": "## Versão 18.0.3.27\n\n### Financeiro\n- Fechamento Especial: agrupar os títulos e gerar o boleto ficou bem mais rápido. Antes, cada agrupamento levava minutos e ficava mais lento a cada boleto feito em sequência, deixando o sistema lento também para os outros usuários. Agora o tempo é o mesmo do primeiro ao último boleto.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.27/RAMSolution.exe",
+        "size": 49603584,
+        "sha256": "5f3aa25155f10e145072201bb6680625a4d12b86579b91929ae95b87dc828098"
+      }
+    ]
   }
 }
