@@ -2680,5 +2680,19 @@
         "sha256": "0f2aff7ed4d7521263e46d7cbd874b53e38a95ef7d5607a1ecf2e12721270c2b"
       }
     ]
+  },
+  "18.0.3.29": {
+    "name": "18.0.3.29",
+    "tag": "18.0.3.29",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.29",
+    "description": "## Versão 18.0.3.29\n\n### Caixa\n- Controle de Caixa, Painel Gerencial: as devoluções de troca não aparecem mais no detalhe do caixa como vendas de valor 0,00 e horário 00:00:00. Elas só geram crédito para o cliente e não mexem no valor do caixa.\n- Painel Gerencial e Fechamento do Caixa: a venda paga só com o crédito de DEVOLUÇÃO/TROCA passa a ser listada e somada na forma DEVOLUÇÃO/TROCA. Antes ela não aparecia, porque não gera financeiro.\n- Painel Gerencial, com o parâmetro \"No Fechamento de Caixa considerar financeiro sem baixa\" ligado: o troco da venda em dinheiro era descontado duas vezes, e a coluna DINHEIRO ficava menor pelo valor do troco. Agora ele é descontado uma vez só, inclusive quando é de até R$ 1,00.\n- Fechamento do Caixa: o troco descontado do DINHEIRO passa a ser só o troco da venda. Antes entravam também outras saídas ligadas a um pedido, como o crédito de uma devolução ou o desconto de um marketplace.\n- Fechamento do Caixa, com o mesmo parâmetro ligado: na venda parcelada, quando a baixa da última parcela tem diferença de centavos em relação à parcela, vale o valor da parcela. O total por forma de pagamento passa a bater com o do Painel Gerencial (antes podia haver diferença de R$ 0,01 no crédito).",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.29/RAMSolution.exe",
+        "size": 49601024,
+        "sha256": "450d7e6846682370756b4bb3475da22b5e59a98be1ed9ae65dda9ccfca6f4489"
+      }
+    ]
   }
 }
