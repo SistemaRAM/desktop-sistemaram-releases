@@ -51,5 +51,19 @@
         "sha256": "21ca9675c6cf2fb0f0c32c6dd94a1a155164e59a2d19f8280bb5de702575c5c6"
       }
     ]
+  },
+  "comandas.1.0.0.5": {
+    "name": "comandas.1.0.0.5",
+    "tag": "comandas.1.0.0.5",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/comandas.1.0.0.5",
+    "description": "Fix Ideris",
+    "anexos": [
+      {
+        "name": "Server.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/comandas.1.0.0.5/Server.exe",
+        "size": 14306816,
+        "sha256": "c4f76b176e7a0903d2df5c72b38394f9bfc4320096581cc7d3872a1ced650cd6"
+      }
+    ]
   }
 }
