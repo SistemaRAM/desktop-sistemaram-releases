@@ -2694,5 +2694,19 @@
         "sha256": "9c9863f0cb3f2c1585dd497cd7df6e3d0c813f3be8bc1085b543f0a9eed918c4"
       }
     ]
+  },
+  "18.0.3.30": {
+    "name": "18.0.3.30",
+    "tag": "18.0.3.30",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.30",
+    "description": "## Versão 18.0.3.30\n\n### Faturamento\n- Empresa Emissora por Documento: nova chave **DANFE (NF-e 55) para cliente CPF/consumidor**. A NF-e de cliente com CPF, sem documento ou consumidor final, gerada pelo botão NF-e ou pelo Faturamento em Lote, sai pela empresa dessa linha. Antes ela seguia a chave do cliente CNPJ regime Normal. Na atualização, a linha nova já vem com a mesma empresa da DANFE Normal, então nada muda até o gestor trocar.\n- Empresa Emissora por Documento: nova chave **Sem nota**. Os pedidos com forma de pagamento marcada como \"sem nota\" gravam a empresa dessa chave. Os pedidos sem nota aparecem como \"Sem nota\" na coluna e no filtro Emissora do Faturamento em Lote.\n- Empresa Emissora por Documento: novo quadro **Boleto por empresa**, com a carteira (forma de pagamento com boleto) de cada empresa emissora. O vendedor escolhe só a forma genérica (ex.: BOLETO), e o pedido e as parcelas em aberto passam para a carteira da empresa que fatura, inclusive no Faturamento em Lote. Parcela que já tem boleto gerado ou remessa enviada não muda. Se a empresa não tiver carteira configurada, o lote avisa e não imprime o boleto daquele pedido.\n- Empresa Emissora por Documento: Gravar e Reaplicar não pedem mais a senha master. Basta a permissão da tela no cadastro de usuário, e toda mudança fica no histórico. Trocar a emissora dentro do pedido continua pedindo a senha do gestor.\n- O \"Como usar\" da tela foi atualizado.\n\n### Nota Fiscal (NF-e)\n- Na nota interestadual, os dados da transportadora vão para o grupo Transportador do XML, como já acontecia na estadual. Antes eles iam só nas Informações Complementares, e a DANFE saía com o quadro Transportador em branco. O veículo e o reboque continuam fora do XML, porque a SEFAZ não aceita esses dados em nota interestadual (rejeição 868).\n- Quando a SEFAZ rejeitava a nota, às vezes aparecia o erro \"'' is not a valid integer value\" no lugar do motivo. Agora aparece a rejeição real da SEFAZ.\n\n### Comissão\n- Atualizar Comissão de Pedidos: novo filtro Classificação do Pedido. Antes a tela mostrava só os pedidos de Venda. Venda continua sendo o filtro padrão.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.30/RAMSolution.exe",
+        "size": 49794560,
+        "sha256": "3cfd0199b62a82f84397b305baa33d59773358a35d896d71dba0be745bfbe296"
+      }
+    ]
   }
 }
