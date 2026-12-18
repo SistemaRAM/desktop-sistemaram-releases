@@ -2708,5 +2708,19 @@
         "sha256": "3cfd0199b62a82f84397b305baa33d59773358a35d896d71dba0be745bfbe296"
       }
     ]
+  },
+  "18.0.3.31": {
+    "name": "18.0.3.31",
+    "tag": "18.0.3.31",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.31",
+    "description": "## Versão 18.0.3.31\n\n### Reforma Tributária 2027: PIS/COFINS e IPI\n- Nova rotina em CADASTRO > Impostos > **Zerar PIS/COFINS e IPI 2027 - Reforma Tributária**, para todas as empresas:\n  - **PIS/COFINS:** as alíquotas vão a 0. O CST de saída de 01 a 09 vira 08, e o produto sem CST recebe 08. Não mexe nos CSTs 49/99, nos CSTs de entrada nem no crédito de entrada.\n  - **IPI:** as alíquotas vão a 0 e o CST 50 vira 51. O produto marcado com \"Mantém IPI após 2027\" não muda.\n  - A rotina mostra uma prévia por tabela e pergunta separado sobre o PIS/COFINS e sobre o IPI. Antes de gravar, salva um script para desfazer a alteração e registra no log do usuário.\n- Nota com data a partir de 2027 (NF-e e NFC-e), mesmo sem rodar a rotina:\n  - PIS/COFINS com CST vazio ou de 01 a 09 sai com CST 08, sem valor;\n  - os outros CSTs ficam como estão, sempre sem valor;\n  - na NF-e, o IPI com CST 51 sai com o código de enquadramento 999 (alíquota zero), e não mais 103.\n- **O motor fiscal novo passa a ser o padrão para todos os clientes** (parâmetro RAM_MOTOR_FISCAL_NOVO = 1, ligado na atualização do banco, inclusive para quem estava com 0).\n  - Em 2027, o motor novo já calcula sem PIS/COFINS, e a base do IBS/CBS sai pelo valor do produto menos o ICMS.\n  - Se algum cliente precisar voltar ao motor anterior, basta pôr o parâmetro em 0.\n\n### Impressão no acesso remoto (RAMPrint)\nValem para quem tem o parâmetro RAM_RAMPRINT_SALVAR_PDF preenchido, que indica a pasta do RAMPrint.\n- **DANFE, DACTE e DAMDFE novos:** ao abrir o documento, o sistema pergunta **Imprimir** ou **Visualizar**. Imprimir grava o PDF na pasta do RAMPrint, que manda para a impressora local; Visualizar mostra na tela, como antes. A impressão direta vai para a pasta sem perguntar.\n- **Intervalo de notas:** sai um PDF por documento. Antes, só um ficava na pasta.\n- **NFC-e:** a nota impressa logo depois da transmissão (impressora térmica) também vai para a pasta do RAMPrint, em vez da impressora do servidor.\n- **Configuração do RAMPrint:** no RAMPrint.ini, mapear as chaves DANFE, DACTE, DAMDFE e NFCe para as impressoras.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.31/RAMSolution.exe",
+        "size": 49808384,
+        "sha256": "81e94cd07f711a9e73c97bedc2f6aa1b949e0185cf684370e30c42f905b13fb9"
+      }
+    ]
   }
 }
