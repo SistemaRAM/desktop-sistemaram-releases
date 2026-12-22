@@ -2741,7 +2741,14 @@
     "name": "18.0.3.33",
     "tag": "18.0.3.33",
     "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.33",
-    "description": "## Versão 18.0.3.33\r\n\r\n### Faturamento\r\n- Empresa Emissora por Documento: o pedido com a marca **Com NFCe** (no app de vendas, **Sem emissão**) passa a usar a chave **Sem nota**, antes do regime do cliente. Antes só a forma de pagamento marcada como \"sem nota\" levava o pedido para essa chave. A marca **Com XML** continua com emissão, pelo regime do cliente. Vale ao gravar o pedido no ERP e na importação do app.\r\n- O pedido sem emissão grava mesmo quando o cliente com CNPJ está sem o regime de apuração.\r\n- Ao abrir e gravar de novo um pedido sem nota, ele continuava a trocar de empresa e de carteira de boleto quando a forma já tinha virado a carteira do banco. Agora ele fica na chave Sem nota, a não ser que a marca seja trocada para Com XML.\r\n- A linha **Sem nota** passou a se chamar \"Pedido sem emissão\" e é obrigatória para ligar o chaveamento.\r\n- O \"Como usar\" da tela foi atualizado.\r\n\r\n### Importação de pedidos\r\n- Ao importar um pedido num Controle Fiscal criado manualmente, o item marcado como **\"Não envia item para NF\"** não entra mais. Antes ele ficava de fora só quando o Controle Fiscal era gerado a partir do pedido.\r",
-    "anexos": []
+    "description": "## Versão 18.0.3.33\n\n### Faturamento\n- Empresa Emissora por Documento: o pedido com a marca **Com NFCe** (no app de vendas, **Sem emissão**) passa a usar a chave **Sem nota**, antes do regime do cliente. Antes só a forma de pagamento marcada como \"sem nota\" levava o pedido para essa chave. A marca **Com XML** continua com emissão, pelo regime do cliente. Vale ao gravar o pedido no ERP e na importação do app.\n- O pedido sem emissão grava mesmo quando o cliente com CNPJ está sem o regime de apuração.\n- Ao abrir e gravar de novo um pedido sem nota, ele continuava a trocar de empresa e de carteira de boleto quando a forma já tinha virado a carteira do banco. Agora ele fica na chave Sem nota, a não ser que a marca seja trocada para Com XML.\n- A linha **Sem nota** passou a se chamar \"Pedido sem emissão\" e é obrigatória para ligar o chaveamento.\n- O \"Como usar\" da tela foi atualizado.\n\n### Importação de pedidos\n- Ao importar um pedido num Controle Fiscal criado manualmente, o item marcado como **\"Não envia item para NF\"** não entra mais. Antes ele ficava de fora só quando o Controle Fiscal era gerado a partir do pedido.\n\n### Financeiro\n- Consulta Financeira (com a baixa nova do financeiro): o rodapé passou a mostrar o **Saldo** em aberto dos títulos selecionados, depois de Juros e Desc. Com pagamento parcial, o Saldo mostra só o que falta pagar.\n- O botão de selecionar tudo não soma de novo as linhas que já estavam marcadas, e agora também soma Juros, Desc. e Saldo.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.33/RAMSolution.exe",
+        "size": 49830912,
+        "sha256": "f8289353ea48f03cbd4a94cf6e1e2bf70991ab36ce7be2afe71e3547eae6788e"
+      }
+    ]
   }
 }
