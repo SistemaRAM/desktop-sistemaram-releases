@@ -2736,5 +2736,19 @@
         "sha256": "5218a52b0f7b30e63e852f973c804dc3425d7d0dcf4ccfe649fe5170e2759d33"
       }
     ]
+  },
+  "18.0.3.33": {
+    "name": "18.0.3.33",
+    "tag": "18.0.3.33",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.33",
+    "description": "## Versão 18.0.3.33\n\n### Faturamento\n- Empresa Emissora por Documento: o pedido com a marca **Com NFCe** (no app de vendas, **Sem emissão**) passa a usar a chave **Sem nota**, antes do regime do cliente. Antes só a forma de pagamento marcada como \"sem nota\" levava o pedido para essa chave. A marca **Com XML** continua com emissão, pelo regime do cliente. Vale ao gravar o pedido no ERP e na importação do app.\n- O pedido sem emissão grava mesmo quando o cliente com CNPJ está sem o regime de apuração.\n- Ao abrir e gravar de novo um pedido sem nota, ele continuava a trocar de empresa e de carteira de boleto quando a forma já tinha virado a carteira do banco. Agora ele fica na chave Sem nota, a não ser que a marca seja trocada para Com XML.\n- A linha **Sem nota** passou a se chamar \"Pedido sem emissão\" e é obrigatória para ligar o chaveamento.\n- O \"Como usar\" da tela foi atualizado.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.33/RAMSolution.exe",
+        "size": 49831936,
+        "sha256": "6f30bb216a08d07f8ac182dd79c9fa7f8fe8e0a6acc3ca842dac3af258b973e8"
+      }
+    ]
   }
 }
