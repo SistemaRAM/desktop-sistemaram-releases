@@ -2722,5 +2722,19 @@
         "sha256": "81e94cd07f711a9e73c97bedc2f6aa1b949e0185cf684370e30c42f905b13fb9"
       }
     ]
+  },
+  "18.0.3.32": {
+    "name": "18.0.3.32",
+    "tag": "18.0.3.32",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.32",
+    "description": "## Versão 18.0.3.32\n\n### Reforma Tributária: início adiado para 01/03/2027\nO STF homologou o acordo da ADI 8053: a CBS, as novas alíquotas do IBS e o Imposto Seletivo começam em **01/03/2027**. Janeiro e fevereiro de 2027 seguem as regras de 2026.\n- **Total da NF-e/NFC-e:** até 28/02/2027 o total da nota continua igual ao valor da nota (o IBS/CBS não soma no total nem nas parcelas). A soma passa a valer para notas emitidas a partir de 01/03/2027.\n- **Alíquotas de IBS/CBS:** até 28/02/2027 ficam as de teste de 2026 (CBS 0,9% e IBS 0,1%). As de 2027 valem a partir de 01/03.\n- **PIS/COFINS e IPI:** continuam normais em janeiro e fevereiro de 2027. A nota com data a partir de 01/03/2027 sai sem PIS/COFINS (CST 08) e com o IPI zerado, mesmo sem rodar a rotina.\n- **Rotina \"Zerar PIS/COFINS e IPI 2027\":** só pode ser executada a partir de 01/03/2027 (rodar na virada de fevereiro para março).\n- **Forma de preço e ICMS sobre o total (SP, MG e PR):** passam a valer a partir de 01/03/2027. Na atualização do banco, as UFs que estavam com início em 01/01/2027 passam para 01/03/2027.\n- **Financeiro, Análise de Preço, Simulador da Reforma e Painel de Impostos:** usam a nova data.\n\n### Importação de pedidos\n- O item marcado como **\"Não envia item para NF\"** não entra mais no Controle Fiscal.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.32/RAMSolution.exe",
+        "size": 49810432,
+        "sha256": "5218a52b0f7b30e63e852f973c804dc3425d7d0dcf4ccfe649fe5170e2759d33"
+      }
+    ]
   }
 }
