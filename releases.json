@@ -2778,5 +2778,19 @@
         "sha256": "5f7214f1adc0d05249762ab2c843743a25e0841d7f207ed7fccbbdfd8cabe00e"
       }
     ]
+  },
+  "18.0.3.36": {
+    "name": "18.0.3.36",
+    "tag": "18.0.3.36",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.36",
+    "description": "## Versão 18.0.3.36\n\n### Pedidos · Saldo do vendedor (conta corrente de crédito)\n- Orçamento que vira **Venda** pela troca do status agora passa pela conferência do saldo ao gravar e entra no saldo do vendedor. Antes ele gravava sem conferir.\n- O **desconto no rodapé do pedido** (Desconto % ou R$ no total) passa a consumir o saldo do vendedor, junto com o desconto dos itens. Item sem tabela de preço continua fora do saldo, e a parte dele no desconto do rodapé também: se metade do valor do pedido é de itens com tabela, metade do desconto consome o saldo. O desconto automático da informação complementar do cliente (ex.: Funrural) não consome.\n- **Cancelar depósito selecionado** voltou a funcionar.\n- **Relatório de lucro**: a venda e o lucro agora descontam o desconto do rodapé.\n- Pedido do app de vendas que passa do saldo do vendedor (quando o app não conseguiu consultar o saldo) entra com o status do parâmetro **RAM_STATUS_PED_BLOQUEADO_APP**, e o motivo fica no log do pedido. Sem o parâmetro preenchido, fica só no log.\n- Com o saldo do vendedor ligado na empresa, \"importar todos\" traz os pedidos do app na ordem em que foram enviados.\n\n### Fiscal · IBS e CBS do Simples Nacional (NT 2026.005)\n- NF-e e NFC-e das empresas do Simples preparadas para informar **IBS e CBS** (grupo próprio do Simples), obrigatório a partir de **01/03/2027**. Recurso **desligado por padrão**: com o parâmetro **RAM_NFE_SIMPLES_IBSCBS_NOVO = 0**, a nota sai como hoje.\n- **Não ligar ainda em produção.** Antes de ligar, é preciso trocar os schemas da NF-e pelos da NT 2026.005 e informar a receita dos últimos 12 meses no Cadastro da Empresa. Testar primeiro em homologação.\n- Valores do parâmetro: 0 = desligado; 1 = vale a partir de 01/03/2027 (em homologação, já vale); 2 = piloto.\n- As telas têm o botão \"Como usar\".\n\n### Fiscal · Devolução\n- Nota de devolução: item com CST **515** do IBS/CBS era gravado como 513. Corrigido.\n\n### PDV\n- Com **RAM_PDV_AGRUPAMENTO_AUTOMATICO = 1**, ao puxar a comanda o PDV só junta itens com o mesmo produto, a mesma OBS **e o mesmo preço**. Preço diferente fica em linha separada, e a quantidade × preço volta a bater com o total da linha.\n\n### Financeiro\n- Consulta Financeira: corrigida a grafia de \"Selecionado(s)\" no rodapé e nas confirmações.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.36/RAMSolution.exe",
+        "size": 50309120,
+        "sha256": "3df790b5871ee782f15a2334ce868436a160456e3faa4dfca0f13562085c816c"
+      }
+    ]
   }
 }
