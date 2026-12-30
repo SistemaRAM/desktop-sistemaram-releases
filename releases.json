@@ -2792,5 +2792,19 @@
         "sha256": "3df790b5871ee782f15a2334ce868436a160456e3faa4dfca0f13562085c816c"
       }
     ]
+  },
+  "18.0.3.37": {
+    "name": "18.0.3.37",
+    "tag": "18.0.3.37",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/18.0.3.37",
+    "description": "## Versão 18.0.3.37\n\n### Fiscal · Painel de Impostos (ajustes de saldo)\n- **Corrigir** e **Cancelar ajuste** voltaram a funcionar. Antes, a tela respondia \"Selecione um ajuste ativo\" mesmo com um ajuste ativo selecionado.\n- O valor aceita vírgula ou ponto nos centavos (1500,50, 1.500,50 ou 1500.50). Se não der para entender o número, a tela avisa e não grava.\n- **Saldo inicial repetido** para a mesma empresa, imposto e data não grava mais: a tela mostra o ajuste que já existe e orienta a usar Corrigir. Em outra data, a tela pergunta antes, porque os dois são somados.\n- **Correção sem saldo inicial** até a data dela: a tela avisa que ela entra no saldo do período, mas não no acumulado, e pergunta se grava.\n- O cartão **Saldo** mostra o saldo anterior e o acumulado em duas linhas, sem cortar o texto.\n\n### Fiscal · IBS e CBS do Simples Nacional (NT 2026.005)\n- O recurso continua **desligado por padrão** (parâmetro **RAM_NFE_SIMPLES_IBSCBS_NOVO = 0**).\n- Empresa do Simples **por fora do DAS** (optante do regime regular do IBS e da CBS): com o parâmetro em 1, a nota destaca IBS e CBS a partir de **01/01/2027**. Quem está dentro do DAS continua em 01/03/2027. Os schemas novos da NF-e precisam estar na máquina que transmite.\n- Por fora do DAS e acima do sublimite (CRT 2): a nota calcula o IBS e a CBS mesmo sem CST na regra fiscal ou em Operação X cClassTrib. O sistema usa o CST padrão do CFOP. Bonificação, transferência e remessa saem sem imposto.\n- Acima do sublimite (CRT 2): nota sem o IBS não é mais transmitida em silêncio. A tela avisa e diz o que fazer.\n- **Ajustar Alíquotas 2027**: grava a CBS também na empresa do Simples por fora do DAS. A mensagem final mostra quantas empresas, estados e cidades foram ajustados, e o que ficou de fora.",
+    "anexos": [
+      {
+        "name": "RAMSolution.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/18.0.3.37/RAMSolution.exe",
+        "size": 50327552,
+        "sha256": "8605d221af7e7a84afbe51abad302036c0502af49e44a93ba3d4b1e6f331a423"
+      }
+    ]
   }
 }
