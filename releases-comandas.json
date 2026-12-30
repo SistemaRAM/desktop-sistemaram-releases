@@ -65,5 +65,19 @@
         "sha256": "c4f76b176e7a0903d2df5c72b38394f9bfc4320096581cc7d3872a1ced650cd6"
       }
     ]
+  },
+  "comandas.1.0.0.6": {
+    "name": "comandas.1.0.0.6",
+    "tag": "comandas.1.0.0.6",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/comandas.1.0.0.6",
+    "description": "- Importação automática dos pedidos do Hub RAM (desligada por padrão; parâmetro `RAM_HUBRAM_IMPORTAR_AUTO`)\n- Pedido sem vínculo de produto ou de forma de pagamento fica pendente, com o motivo\n- Saldo do Hub RAM enviado para todos os vínculos do produto\n- Fila de saldo não para mais por causa de produto sem vínculo\n\nA importação automática exige a versão do ERP que cria a tabela `HUB_PEDIDOS_AUTO`.",
+    "anexos": [
+      {
+        "name": "Server.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/comandas.1.0.0.6/Server.exe",
+        "size": 16045056,
+        "sha256": "7002d58b9e3792c4282427c229afcc25419beeb36301ddf6d2daaacb7fe6ca00"
+      }
+    ]
   }
 }
