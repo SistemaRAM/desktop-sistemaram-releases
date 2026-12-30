@@ -79,5 +79,19 @@
         "sha256": "6f1a432ede5f32379b55f4ae508725683c80d08c0816f1f6676e2ae240d4c1f6"
       }
     ]
+  },
+  "comandas.1.0.0.7": {
+    "name": "comandas.1.0.0.7",
+    "tag": "comandas.1.0.0.7",
+    "link": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/tag/comandas.1.0.0.7",
+    "description": "- O Server liga as rotinas mesmo quando a porta 2001 (app de comandas) não abre; o motivo aparece na tela e no log\n- Erros ao abrir passam a ser gravados no log\n- Hub RAM: produto com saldo negativo é enviado com estoque 0\n\nInclui o que entrou na comandas.1.0.0.6 (importação automática dos pedidos do Hub RAM, desligada por padrão). A importação automática exige a versão do ERP que cria a tabela `HUB_PEDIDOS_AUTO`.",
+    "anexos": [
+      {
+        "name": "Server.exe",
+        "url": "https://github.com/SistemaRAM/desktop-sistemaram-releases/releases/download/comandas.1.0.0.7/Server.exe",
+        "size": 16046592,
+        "sha256": "cff4089c6fe35e0ec4a2974b8029fc3da8e8681d14dd3a784b0340f400b70981"
+      }
+    ]
   }
 }
